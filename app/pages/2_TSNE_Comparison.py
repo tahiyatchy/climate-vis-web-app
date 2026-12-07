@@ -1,4 +1,3 @@
-import json
 from data_pipeline import load_and_embed_data
 import numpy as np
 from sklearn.impute import SimpleImputer

@@ -1,4 +1,3 @@
-import json
 from data_pipeline import load_and_embed_data
 import streamlit as st
 import streamlit.components.v1 as components
