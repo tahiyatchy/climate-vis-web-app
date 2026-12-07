@@ -6,6 +6,7 @@ This narrative visualization web application consists of 5 interactive pages sho
 3. Heat & Hospitalizations
 4. Air & Respiratory
 5. Interactive Sandbox
+
 Previews of the pages are shown below:
 
 <img width="2245" height="1342" alt="image" src="https://github.com/user-attachments/assets/184375be-d2b7-408f-b013-d48f9086145a" />
