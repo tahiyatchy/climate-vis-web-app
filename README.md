@@ -1,5 +1,6 @@
 # Global Acceleration of Climate Disaster
 ## By Tahiyat Chy and Shreeya Mendpara
+### [Click here to navigate to the web app.]([url](https://climate-vis-web-app.streamlit.app/))
 This narrative visualization web application consists of 5 interactive pages showing global climate impact overtime using 2 Kaggle datasets. The 5 pages are as follows:
 1. Global Baseline
 2. Factor Matrix
