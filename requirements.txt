@@ -1,0 +1,8 @@
+streamlit
+scikit-learn
+pathlib
+numpy
+pandas
+kagglehub
+json
+glob
